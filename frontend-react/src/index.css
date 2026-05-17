@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lpu-orange: #f37021;
+  --color-lpu-blue: #0a2d5e;
+}
+
+:root {
+  --lpu-orange: #f37021;
+  --lpu-blue: #0a2d5e;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.btn-primary {
+  @apply bg-lpu-orange text-white font-bold py-2 px-6 rounded-lg hover:bg-orange-600 transition-all duration-300 shadow-md hover:shadow-lg active:scale-95;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-100 p-6;
+}
